@@ -411,11 +411,7 @@ if __name__ == "__main__":
                         help="The maximum zoom of the heatmap. (default: %(default)s)", default=4)
     parser.add_argument("--newjson", dest="newjson", action="store_true", help="Input file is in the new JSON format.")
 
-    args = parser.parse_args()
-    # if args.newjson:
-    #     # Use .newjson extension for new format
-    #     data_file = [f if f.endswith('.newjson') else f + '.newjson' for f in args.files]
-    # else:    
+    args = parser.parse_args()   
         
     data_file = args.files
     output_file = args.output
